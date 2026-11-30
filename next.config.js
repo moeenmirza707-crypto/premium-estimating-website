@@ -1,8 +1,14 @@
 /** @type {import('next').NextConfig} */
+const isGitHubPages = process.env.GITHUB_ACTIONS === "true";
+const repositoryName = "premium-estimating-website";
+
 const nextConfig = {
   poweredByHeader: false,
+  output: "export",
+  trailingSlash: true,
+  basePath: isGitHubPages ? `/${repositoryName}` : "",
   images: {
-    remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
+    unoptimized: true,
   },
 };
 

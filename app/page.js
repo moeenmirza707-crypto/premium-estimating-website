@@ -34,7 +34,7 @@ export default function HomePage() {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Premium Estimating",
-    url: "https://premiumestimating.com",
+    url: "https://moeenmirza707-crypto.github.io/premium-estimating-website/",
     description: "Construction estimating and material takeoff services for contractors and builders across the United States.",
     areaServed: { "@type": "Country", name: "United States" },
     knowsAbout: ["Construction cost estimating", "Material takeoffs", "Quantity takeoffs", "Residential construction", "Commercial construction"],

@@ -3,7 +3,9 @@ import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 
 export const metadata = {
-  metadataBase: new URL("https://premiumestimating.com"),
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://premiumestimating.com",
+  ),
   title: {
     default: "Premium Estimating | Construction Cost Estimating Services",
     template: "%s | Premium Estimating",
